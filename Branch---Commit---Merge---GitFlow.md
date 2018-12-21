@@ -1,0 +1,1 @@
+[GitFlow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) is a commonly used approach that maps pretty well to the philosophy presented elsewhere.
